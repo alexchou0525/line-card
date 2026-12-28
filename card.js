@@ -1,5 +1,5 @@
 // 名片內容。改按鈕網址改這裡；LIFF_ID 由 LINE 開發者後台取得。
-const LIFF_ID = '';
+const LIFF_ID = '2013462240-syp1AHfB';
 const TIKTOK = ''; // 填了網址，第 4 張才會出現 TikTok 按鈕
 function buildCard(base, liffId) {
   const img = (f, r) => ({ type: 'image', url: base + f, size: 'full', aspectRatio: r, aspectMode: 'cover' });
