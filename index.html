@@ -12,5 +12,5 @@ const share=async()=>{
     m.textContent=r?'名片已送出，謝謝！':'還沒選好友，可以再按一次';if(r&&liff.isInClient())setTimeout(()=>liff.closeWindow(),900)}
   catch(e){m.textContent='沒有成功：'+(e.message||e.code)}};
 b.onclick=share;
-(async()=>{try{await liff.init({liffId:LIFF_ID});b.disabled=false;m.textContent='';if(liff.isInClient())share()}catch(e){m.textContent='名片還沒設定好：'+(e.message||e.code)}})()
+(async()=>{try{await liff.init({liffId:LIFF_ID});b.disabled=false;m.textContent='';if(liff.isInClient()&&!/aizhi/.test(decodeURIComponent(location.search)))share()}catch(e){m.textContent='名片還沒設定好：'+(e.message||e.code)}})()
 }</script></body></html>
