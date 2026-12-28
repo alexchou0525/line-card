@@ -15,7 +15,7 @@ function buildCard(base, liffId) {
     bubble(half(2), [gold('加鈞鴻 LINE', 'https://line.me/ti/p/~alexchou0525')], '#0B1838'),
     bubble(half(3), [gold('認識鈞鴻', fb)], '#0B1838'),
     bubble([img('c4a.jpg', '1024:689')], [
-      gold('0918389499', 'tel:0918389499'), blue('Facebook', fb),
+      gold('0918-389-499', 'tel:0918389499'), blue('Facebook', fb),
       blue('林口富璟團隊粉專', 'https://www.facebook.com/luxlinkrealty'),
       { type: 'box', layout: 'vertical', backgroundColor: '#22376C', cornerRadius: '10px', paddingAll: '10px', spacing: '2px',
         action: { type: 'uri', label: 'Instagram 富璟團隊', uri: 'https://www.instagram.com/luxlink_a9/' }, contents: [
